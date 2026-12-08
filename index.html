@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Undangan Pernikahan – Agha & Aneta</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bunga.css">
+</head>
+<body class="locked">
+
+<div id="petals" aria-hidden="true"></div>
+<div class="fabs">
+  <button class="fab" id="mus" aria-label="Putar atau jeda musik">♪</button>
+  <button class="fab" id="up" aria-label="Kembali ke atas">↑</button>
+</div>
+
+<!-- Sampul -->
+<section id="cover" class="dark">
+  <div class="cv">
+    <p class="k">THE WEDDING OF</p>
+    <h1 data-couple></h1>
+    <p class="k">KEPADA YTH. BAPAK/IBU/SAUDARA/I</p>
+    <h2 class="gn serif" id="guest">Tamu Undangan</h2>
+    <p class="k" id="coverDate"></p>
+    <button class="btn" id="openBtn">✉ Buka Undangan</button>
+  </div>
+</section>
+
+<main>
+  <header class="sec dark hero" id="top">
+    <p>THE WEDDING OF</p>
+    <h1 data-couple></h1>
+    <p id="heroDate"></p>
+  </header>
+
+  <section class="sec soft">
+    <div class="wrap">
+      <p class="lead">We Found Love</p>
+      <h2>Walimatul ’Ursy</h2>
+      <p class="mu serif" style="font-size:1.25rem;font-style:italic">“Dan di antara tanda-tanda (kebesaran-Nya) ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya.”</p>
+      <p style="color:var(--gd);font-size:13px;letter-spacing:1.5px;margin-top:12px">QS. Ar-Rum: 21</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="lead">Assalamu’alaikum Wr. Wb.</p>
+      <p class="mu">Maha Suci Allah SWT yang telah menciptakan makhluk-Nya berpasang-pasangan. Dengan memohon rahmat dan ridho-Nya, kami bermaksud menyelenggarakan syukuran pernikahan kami.</p>
+      <div class="pair" style="margin-top:28px">
+        <article class="card"><div class="ring"><img src="foto/pria.jpg" alt="Agha Shankara"></div><h3>Agha Shankara</h3><p style="color:var(--gd);font-size:.9rem">Putra dari</p><p class="mu">Bapak Aditya Wijaya &amp; Ibu Santi Utami</p></article>
+        <article class="card"><div class="ring"><img src="foto/wanita.jpg" alt="Aneta Charvi"></div><h3>Aneta Charvi</h3><p style="color:var(--gd);font-size:.9rem">Putri dari</p><p class="mu">Bapak Guntur Mahendra &amp; Ibu Aliya Putri</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="wrap">
+      <p class="lead">Menghitung Hari</p>
+      <h2>Menuju Hari Bahagia</h2>
+      <div class="cd" role="timer" aria-live="off">
+        <div><b id="d">00</b><small>HARI</small></div>
+        <div><b id="h">00</b><small>JAM</small></div>
+        <div><b id="m">00</b><small>MENIT</small></div>
+        <div><b id="s">00</b><small>DETIK</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="lead">Rangkaian Acara</p>
+      <h2>Jadwal &amp; Lokasi</h2>
+      <div class="ev" id="events"></div>
+    </div>
+  </section>
+
+  <section class="sec soft">
+    <div class="wrap">
+      <p class="lead">Our Story</p>
+      <h2>Kisah Kami</h2>
+      <div id="story"></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="lead">Our Gallery</p>
+      <h2>Galeri</h2>
+      <div class="gal" id="gal"></div>
+    </div>
+  </section>
+
+  <section class="sec soft">
+    <div class="wrap">
+      <p class="lead">Wedding Gift</p>
+      <h2>Hadiah Pernikahan</h2>
+      <p class="mu">Doa dan restu Anda sudah cukup sebagai hadiah. Jika berkenan memberi lebih, kami menerimanya dengan senang hati.</p>
+      <div class="gift" id="gifts"></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="lead">Best Wishes</p>
+      <h2>RSVP &amp; Ucapan</h2>
+      <p class="mu">Kirimkan konfirmasi kehadiran dan doa terbaik Anda untuk kami.</p>
+      <div class="cnt">
+        <div><b id="nH">0</b><small>Hadir</small></div>
+        <div><b id="nT">0</b><small>Tidak hadir</small></div>
+        <div><b id="nR">0</b><small>Masih ragu</small></div>
+      </div>
+      <div class="card" style="margin-top:0">
+        <form id="rsvp" novalidate>
+          <div class="f"><label for="nama">Nama lengkap</label><input id="nama" placeholder="Masukkan nama Anda" maxlength="60"></div>
+          <div class="f"><label for="stat">Konfirmasi kehadiran</label>
+            <select id="stat"><option>Hadir</option><option>Tidak Hadir</option><option>Masih Ragu</option></select></div>
+          <div class="f"><label for="pesan">Pesan &amp; doa restu</label><textarea id="pesan" rows="4" maxlength="300" placeholder="Tuliskan ucapan dan doa untuk kedua mempelai"></textarea></div>
+          <p id="err" role="alert"></p>
+          <button class="btn" type="submit">Kirim ucapan &amp; konfirmasi</button>
+        </form>
+      </div>
+      <div id="wl"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <p class="sc" data-couple style="margin-top:10px"></p>
+  <p style="font-size:13px;opacity:.8">Wassalamu’alaikum Wr. Wb.</p>
+</footer>
+
+<audio id="bgm" src="musik.mp3" loop preload="none"></audio>
+<div id="lb"><button id="lbP" aria-label="Foto sebelumnya">‹</button><img id="lbImg" alt=""><button id="lbN" aria-label="Foto berikutnya">›</button><button id="lbX" aria-label="Tutup">×</button></div>
+
+<script src="script.js"></script>
+<script src="bunga.js"></script>
+</body>
+</html>

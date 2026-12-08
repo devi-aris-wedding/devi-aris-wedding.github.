@@ -1,0 +1,18 @@
+/* ===== Hiasan bunga (tambahan, tidak mengubah style.css) ===== */
+.bg-corner{position:absolute;width:clamp(120px,34vw,210px);height:auto;pointer-events:none;z-index:1;transform-origin:var(--o,0 0);animation:bgsway 7s ease-in-out infinite alternate}
+.bg-corner.tl{top:0;left:0;--o:0 0}
+.bg-corner.tr{top:0;right:0;transform:scaleX(-1);--o:100% 0}
+.bg-corner.bl{bottom:0;left:0;transform:scaleY(-1);--o:0 100%}
+.bg-corner.br{bottom:0;right:0;transform:scale(-1,-1);--o:100% 100%}
+.bg-corner.tr{animation-name:bgswayX}.bg-corner.bl{animation-name:bgswayY}.bg-corner.br{animation-name:bgswayXY}
+@keyframes bgsway{to{transform:rotate(3deg)}}
+@keyframes bgswayX{from{transform:scaleX(-1) rotate(0)}to{transform:scaleX(-1) rotate(3deg)}}
+@keyframes bgswayY{from{transform:scaleY(-1) rotate(0)}to{transform:scaleY(-1) rotate(3deg)}}
+@keyframes bgswayXY{from{transform:scale(-1,-1) rotate(0)}to{transform:scale(-1,-1) rotate(3deg)}}
+.cv,.hero>*,footer>*{position:relative;z-index:2}
+.sec,footer{position:relative}
+.sec:not(.hero)>.wrap{position:relative;z-index:2}
+.sec .bg-corner{opacity:.55;width:clamp(90px,24vw,150px)}
+.bg-div{display:block;width:min(260px,70%);height:auto;margin:0 auto 14px}
+footer .bg-corner{opacity:.8;width:clamp(90px,24vw,150px)}
+@media(prefers-reduced-motion:reduce){.bg-corner{animation:none!important}}
